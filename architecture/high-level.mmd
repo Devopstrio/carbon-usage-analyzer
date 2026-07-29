@@ -1,0 +1,6 @@
+graph TD
+    Telemetry["Workload Telemetry Collector"] --> Router["API Gateway / Router"]
+    Router --> Calculator["Carbon Footprint Calculator"]
+    Calculator --> PUECollector["PUE & Grid Intensity Collector"]
+    PUECollector --> PolicyEngine["Sustainability Policy Engine"]
+    PolicyEngine --> Dashboard["FinOps Green Governance Dashboard"]

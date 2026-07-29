@@ -1,0 +1,11 @@
+sequenceDiagram
+    participant Client as Workload Telemetry Collector
+    participant Calculator as Carbon Calculator
+    participant PUE as PUE Collector
+    participant Policy as Policy Engine
+
+    Client->>Calculator: Submit ResourceEnergyMetrics Payload
+    Calculator->>PUE: Query Regional Carbon Intensity (gCO2/kWh)
+    PUE-->>Calculator: Return PUE & Grid Factors
+    Calculator->>Policy: Send CarbonFootprintReport (Scope 1/2/3)
+    Policy-->>Client: Return CarbonPolicyEvaluation & Green Region Target
