@@ -1,0 +1,7 @@
+{
+  "resource_id": "srv-us-east-1a",
+  "provider": "AWS",
+  "region": "us-east-1",
+  "avg_power_watts": 450.0,
+  "operating_hours": 720.0
+}

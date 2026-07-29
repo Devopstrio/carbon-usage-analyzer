@@ -1,0 +1,8 @@
+{
+  "resource_id": "heavy-gpu-node-99",
+  "is_policy_compliant": false,
+  "policy_limit_co2_kg": 50.0,
+  "actual_co2_kg": 137.862,
+  "recommended_green_region": "us-west-2",
+  "warning_message": "Workload heavy-gpu-node-99 exceeded carbon threshold (137.862 kg > 50.0 kg limit)."
+}

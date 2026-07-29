@@ -1,0 +1,8 @@
+{
+  "resource_id": "container-green-01",
+  "is_policy_compliant": true,
+  "policy_limit_co2_kg": 50.0,
+  "actual_co2_kg": 10.0,
+  "recommended_green_region": null,
+  "warning_message": null
+}

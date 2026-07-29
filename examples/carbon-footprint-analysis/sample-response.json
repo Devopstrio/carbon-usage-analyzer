@@ -1,0 +1,8 @@
+{
+  "resource_id": "srv-us-east-1a",
+  "energy_kwh": 372.6,
+  "scope1_co2_kg": 2.7572,
+  "scope2_co2_kg": 121.3186,
+  "scope3_co2_kg": 13.7862,
+  "total_co2_kg": 137.862
+}
