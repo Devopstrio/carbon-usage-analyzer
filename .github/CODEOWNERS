@@ -1,0 +1,4 @@
+# Codeowners for Carbon Usage Analyzer
+*         @Devopstrio/sustainability-engineers
+/src/     @Devopstrio/python-architects
+/terraform/ @Devopstrio/platform-team
